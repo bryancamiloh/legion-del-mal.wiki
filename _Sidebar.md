@@ -1,3 +1,6 @@
-## [Home](Home)
-## [About](About)
-## [Contact](Contact)
+## Home
+[Ir a Home](Home)
+## About
+[About](About)
+## Contact
+[Contact](Contact)
